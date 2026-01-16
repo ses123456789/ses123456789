@@ -39,7 +39,7 @@ const aboutMe = {
   </a>&nbsp;&nbsp;
 
   <!-- CV -->
-  <a href="https://tu-dominio.com/cv.pdf" target="_blank">
+  <a href="./CV Santiago Estrada (EN).pdf" target="_blank">
     <img src="https://img.icons8.com/ios-filled/50/000000/resume.png" width="40" />
   </a>
 </p>
